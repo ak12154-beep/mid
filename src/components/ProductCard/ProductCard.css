@@ -1,0 +1,11 @@
+.product-card__image{
+    width: 150px;
+}
+
+.product-card{
+    border: 1px solid black;
+    display: block;
+    background-color: antiquewhite;
+    padding: 10px;
+    text-decoration: none;
+}
